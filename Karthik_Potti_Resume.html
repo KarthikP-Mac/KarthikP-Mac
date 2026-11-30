@@ -1,75 +1,938 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<title>Karthik Potti – Resume</title>
-<style>
-  body {font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; padding: 24px; color: #111827; background:#f8fafc; line-height:1.5;}
-  .center {text-align:center; margin-bottom:12px;}
-  .center h1 {margin:0; font-size:1.8rem; font-weight:bold;}
-  .center p {margin:2px 0; font-size:0.9rem;}
-  a {color:#2563eb; text-decoration:none;}
-  h2 {color:#1d4ed8; font-size:1.2rem; text-transform:uppercase; margin-top:24px; margin-bottom:8px; border-bottom:1px solid #cbd5e1; padding-bottom:2px;}
-  .skill-row {margin-bottom:4px;}
-  .skill-row b {font-weight:600;}
-  ul {margin:0;padding-left:1.2rem;}
-  li {margin-bottom:4px;}
-</style>
+  <meta charset="UTF-8">
+  <meta id="my-viewport" name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="vKsLioTkuhVswY-CQ8q3Kxjdl7qxVrhWCz6NOSYZGq8" />
+  <meta name="description"
+    content="Official resume of Karthik Potti (KarthikP-Mac) - Full Stack Developer & AI Engineer with 4+ years experience in Java, Spring Boot, React, Angular, Node.js, Python, GenAI, and Cloud Microservices." />
+  <meta name="keywords"
+    content="Karthik Potti, Full Stack Developer, AI Engineer, Software Engineer, Java Spring Boot, React, Angular, GenAI, RAG, LangChain, Resume" />
+  <meta name="author" content="Karthik Potti">
+
+  <title>Karthik Potti - Latest Resume | Full Stack Developer</title>
+
+  <!-- Favicons -->
+  <link rel="icon" href="https://raw.githubusercontent.com/KarthikP-Mac/KarthikP-Mac/main/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="16x16"
+    href="https://raw.githubusercontent.com/KarthikP-Mac/KarthikP-Mac/main/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32"
+    href="https://raw.githubusercontent.com/KarthikP-Mac/KarthikP-Mac/main/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48"
+    href="https://raw.githubusercontent.com/KarthikP-Mac/KarthikP-Mac/main/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180"
+    href="https://raw.githubusercontent.com/KarthikP-Mac/KarthikP-Mac/main/apple-touch-icon.png">
+
+  <!-- Favicon race condition fix & Mobile desktop view prompt -->
+  <script>
+    (function () {
+      var faviconUrl = 'https://raw.githubusercontent.com/KarthikP-Mac/KarthikP-Mac/main/favicon.png';
+      function forceFavicon() {
+        var old = document.querySelectorAll('link[rel="icon"], link[rel="shortcut icon"]');
+        old.forEach(function (el) { el.parentNode.removeChild(el); });
+        var link = document.createElement('link');
+        link.rel = 'icon';
+        link.type = 'image/png';
+        link.href = faviconUrl + '?v=' + Date.now();
+        document.head.appendChild(link);
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', forceFavicon);
+      }
+      forceFavicon();
+      setTimeout(forceFavicon, 100);
+      setTimeout(forceFavicon, 500);
+      setTimeout(forceFavicon, 1500);
+    })();
+
+    document.addEventListener('DOMContentLoaded', function () {
+      if (window.innerWidth < 992) {
+        var userConfirm = confirm(
+          "CHANGE SUMMARY:\n" +
+          "• Forces full desktop width layout (1200px)\n" +
+          "• Zooms out to fit the resume layout on your screen\n" +
+          "• Enables horizontal scrolling if needed\n\n" +
+          "Click 'OK' to apply these desktop layout changes:"
+        );
+        if (userConfirm) {
+          var viewport = document.getElementById('my-viewport');
+          if (viewport) {
+            viewport.setAttribute('content', 'width=1200, initial-scale=0.3, shrink-to-fit=no');
+          }
+          document.body.classList.add('force-desktop');
+          var wrapper = document.getElementById('resume-wrapper');
+          if (wrapper) {
+            wrapper.classList.add('force-desktop');
+          }
+        }
+      }
+    });
+  </script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..800;1,14..32,300..800&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome 6.5.1 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    :root {
+      --primary-color: #0f172a;
+      --secondary-color: #334155;
+      --muted-color: #64748b;
+      --border-color: #0f172a;
+      --rule-color: #cbd5e1;
+      --accent-blue: #2563eb;
+      --accent-blue-hover: #1d4ed8;
+      --bg-page: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #111827;
+
+      /* Badge Themes */
+      --badge-demo-bg: #eff6ff;
+      --badge-demo-text: #1d4ed8;
+      --badge-demo-border: #bfdbfe;
+      --badge-demo-hover-bg: #2563eb;
+
+      --badge-web-bg: #f0fdf4;
+      --badge-web-text: #15803d;
+      --badge-web-border: #bbf7d0;
+      --badge-web-hover-bg: #16a34a;
+
+      --badge-asset-bg: #faf5ff;
+      --badge-asset-text: #7e22ce;
+      --badge-asset-border: #e9d5ff;
+      --badge-asset-hover-bg: #9333ea;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-size: 13px;
+      line-height: 1.38;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      padding: 24px 16px 48px;
+    }
+
+    .force-desktop {
+      width: 1200px !important;
+      min-width: 1200px !important;
+      max-width: 1200px !important;
+      overflow-x: auto !important;
+    }
+
+    .resume-wrapper {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border-radius: 6px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, .08), 0 1px 3px rgba(0, 0, 0, .04);
+      border: 1px solid #e2e8f0;
+      padding: 34px 40px;
+    }
+
+    header.resume-header {
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    .name-title {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--primary-color);
+      margin-bottom: 2px;
+    }
+
+    .sub-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent-blue);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 8px;
+    }
+
+    .contact-container {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      align-items: center;
+      justify-content: center;
+      font-size: 12.5px;
+      color: var(--secondary-color);
+    }
+
+    .contact-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      row-gap: 4px;
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--secondary-color);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color .15s ease;
+    }
+
+    .contact-item:hover {
+      color: var(--accent-blue);
+    }
+
+    .contact-icon {
+      font-size: 13px;
+      color: var(--accent-blue);
+      width: 14px;
+    }
+
+    .contact-divider {
+      color: #94a3b8;
+      font-weight: 300;
+      user-select: none;
+    }
+
+    section.resume-section {
+      margin-top: 11px;
+    }
+
+    .section-title {
+      font-size: 12.5px;
+      font-weight: 750;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--primary-color);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+      padding-bottom: 2.5px;
+      border-bottom: 1.5px solid var(--border-color);
+    }
+
+    .summary-text {
+      text-align: justify;
+      color: var(--text-main);
+      font-size: 12.5px;
+      line-height: 1.38;
+    }
+
+    .skills-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+      font-size: 12.5px;
+      line-height: 1.36;
+    }
+
+    .skill-row {
+      display: block;
+    }
+
+    .skill-category {
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+
+    .skill-items {
+      color: var(--text-main);
+    }
+
+    .experience-block {
+      margin-top: 6px;
+    }
+
+    .role-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 13px;
+    }
+
+    .role-title {
+      font-weight: 750;
+      color: var(--primary-color);
+    }
+
+    .role-dates {
+      font-weight: 600;
+      color: var(--primary-color);
+      font-size: 12.5px;
+      white-space: nowrap;
+    }
+
+    .company-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 12px;
+      color: var(--secondary-color);
+      font-style: italic;
+      margin-bottom: 6px;
+    }
+
+    .project-group {
+      margin-top: 5px;
+      margin-bottom: 4px;
+    }
+
+    .project-subheading {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin-bottom: 2px;
+    }
+
+    ul.bullet-list {
+      list-style-type: disc;
+      padding-left: 17px;
+      margin: 0;
+    }
+
+    ul.bullet-list li {
+      font-size: 12.5px;
+      line-height: 1.36;
+      color: var(--text-main);
+      margin-bottom: 2px;
+      text-align: justify;
+    }
+
+    .projects-container {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-top: 5px;
+    }
+
+    .project-card-item {
+      font-size: 12.5px;
+      line-height: 1.38;
+      text-align: justify;
+    }
+
+    .project-name {
+      font-weight: 750;
+      color: var(--primary-color);
+    }
+
+    .project-tech {
+      font-style: italic;
+      color: var(--secondary-color);
+      font-weight: 500;
+    }
+
+    .link-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 650;
+      padding: 1.5px 7.5px;
+      border-radius: 4px;
+      text-decoration: none;
+      line-height: 1.3;
+      white-space: nowrap;
+      margin-left: 5px;
+      vertical-align: middle;
+      transition: all .2s cubic-bezier(.4, 0, .2, 1);
+      box-shadow: 0 1px 2px rgba(0, 0, 0, .04);
+      cursor: pointer;
+    }
+
+    .link-badge.badge-demo {
+      background-color: var(--badge-demo-bg);
+      color: var(--badge-demo-text);
+      border: 1px solid var(--badge-demo-border);
+    }
+
+    .link-badge.badge-demo i {
+      font-size: 10px;
+      color: var(--badge-demo-text);
+      transition: transform .2s ease, color .2s ease;
+    }
+
+    .link-badge.badge-demo:hover {
+      background-color: var(--badge-demo-hover-bg);
+      color: #fff;
+      border-color: var(--badge-demo-hover-bg);
+      box-shadow: 0 3px 8px rgba(37, 99, 235, .3);
+      transform: translateY(-1.5px);
+    }
+
+    .link-badge.badge-demo:hover i {
+      color: #fff;
+      transform: translate(1px, -1px);
+    }
+
+    .link-badge.badge-website {
+      background-color: var(--badge-web-bg);
+      color: var(--badge-web-text);
+      border: 1px solid var(--badge-web-border);
+    }
+
+    .link-badge.badge-website i {
+      font-size: 10px;
+      color: var(--badge-web-text);
+      transition: transform .2s ease, color .2s ease;
+    }
+
+    .link-badge.badge-website:hover {
+      background-color: var(--badge-web-hover-bg);
+      color: #fff;
+      border-color: var(--badge-web-hover-bg);
+      box-shadow: 0 3px 8px rgba(22, 163, 74, .3);
+      transform: translateY(-1.5px);
+    }
+
+    .link-badge.badge-website:hover i {
+      color: #fff;
+      transform: scale(1.15);
+    }
+
+    .link-badge.badge-asset {
+      background-color: var(--badge-asset-bg);
+      color: var(--badge-asset-text);
+      border: 1px solid var(--badge-asset-border);
+    }
+
+    .link-badge.badge-asset i {
+      font-size: 10px;
+      color: var(--badge-asset-text);
+      transition: transform .2s ease, color .2s ease;
+    }
+
+    .link-badge.badge-asset:hover {
+      background-color: var(--badge-asset-hover-bg);
+      color: #fff;
+      border-color: var(--badge-asset-hover-bg);
+      box-shadow: 0 3px 8px rgba(147, 51, 234, .3);
+      transform: translateY(-1.5px);
+    }
+
+    .link-badge.badge-asset:hover i {
+      color: #fff;
+      transform: scale(1.15);
+    }
+
+    .pulse-dot {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: #22c55e;
+      margin-right: 2px;
+      box-shadow: 0 0 0 1.5px rgba(34, 197, 94, .3);
+      animation: pulseAnimation 2s infinite;
+    }
+
+    @keyframes pulseAnimation {
+      0% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, .4);
+      }
+
+      70% {
+        box-shadow: 0 0 0 4px rgba(34, 197, 94, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+      }
+    }
+
+    .hobby-block,
+    .education-block {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      margin-top: 4px;
+      font-size: 12.5px;
+      line-height: 1.36;
+    }
+
+    .hobby-item strong,
+    .edu-degree strong {
+      color: var(--primary-color);
+      font-weight: 700;
+    }
+
+    .hobby-item em,
+    .edu-degree {
+      color: var(--secondary-color);
+      font-style: italic;
+    }
+
+    .languages-row strong {
+      color: var(--primary-color);
+      font-weight: 750;
+    }
+
+    @media screen and (max-width:768px) {
+      body {
+        padding: 12px 8px 30px;
+      }
+
+      .resume-wrapper {
+        padding: 24px 18px;
+        border-radius: 4px;
+      }
+
+      .contact-line {
+        gap: 8px;
+      }
+
+      .contact-divider {
+        display: none;
+      }
+
+      .role-row,
+      .company-row,
+      .edu-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .role-dates,
+      .company-location,
+      .edu-meta {
+        font-size: 11.5px;
+        margin-top: 1px;
+      }
+
+      .summary-text,
+      ul.bullet-list li,
+      .project-card-item {
+        text-align: left;
+      }
+
+      .link-badge {
+        margin-top: 4px;
+        margin-left: 0;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 4mm 6mm 4mm 6mm;
+      }
+
+      html,
+      body {
+        background: #fff !important;
+        color: #000 !important;
+        font-size: 8.2pt !important;
+        line-height: 1.15 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      #resume-wrapper,
+      .resume-wrapper {
+        max-width: 100% !important;
+        width: 100% !important;
+        box-shadow: none !important;
+        border: none !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        zoom: 0.88;
+        transform-origin: top center;
+      }
+
+      header.resume-header {
+        margin-bottom: 2pt !important;
+      }
+
+      .name-title {
+        font-size: 15pt !important;
+        color: #000 !important;
+        margin-bottom: 0 !important;
+        line-height: 1.1 !important;
+        letter-spacing: -0.3px !important;
+      }
+
+      .sub-title {
+        font-size: 8pt !important;
+        color: #1e3a8a !important;
+        margin-bottom: 2pt !important;
+        line-height: 1.1 !important;
+      }
+
+      .contact-container {
+        font-size: 7.5pt !important;
+        gap: 1pt !important;
+      }
+
+      .contact-line {
+        gap: 6pt !important;
+        row-gap: 1pt !important;
+      }
+
+      .contact-item,
+      .contact-icon {
+        color: #000 !important;
+      }
+
+      .contact-divider {
+        color: #64748b !important;
+      }
+
+      section.resume-section {
+        margin-top: 3.5pt !important;
+      }
+
+      .section-title {
+        font-size: 8.2pt !important;
+        color: #000 !important;
+        border-bottom: 0.8pt solid #000 !important;
+        padding-bottom: 0.5pt !important;
+        margin-bottom: 1.5pt !important;
+        letter-spacing: 0.4px !important;
+      }
+
+      .summary-text {
+        font-size: 7.7pt !important;
+        line-height: 1.14 !important;
+        color: #000 !important;
+        text-align: justify !important;
+      }
+
+      .skills-block {
+        gap: 0.8pt !important;
+        font-size: 7.6pt !important;
+        line-height: 1.13 !important;
+      }
+
+      .experience-block {
+        margin-top: 1.5pt !important;
+      }
+
+      .role-row {
+        font-size: 8pt !important;
+        line-height: 1.15 !important;
+      }
+
+      .role-dates {
+        font-size: 7.6pt !important;
+      }
+
+      .company-row {
+        font-size: 7.4pt !important;
+        margin-bottom: 1.5pt !important;
+        color: #374151 !important;
+      }
+
+      .project-group {
+        margin-top: 2pt !important;
+        margin-bottom: 1pt !important;
+      }
+
+      .project-subheading {
+        font-size: 7.8pt !important;
+        margin-bottom: 0.5pt !important;
+      }
+
+      ul.bullet-list {
+        padding-left: 10pt !important;
+        margin: 0 !important;
+      }
+
+      ul.bullet-list li {
+        font-size: 7.6pt !important;
+        line-height: 1.13 !important;
+        margin-bottom: 0.5pt !important;
+        color: #000 !important;
+        text-align: justify !important;
+      }
+
+      .projects-container {
+        gap: 1.5pt !important;
+        margin-top: 1.5pt !important;
+      }
+
+      .project-card-item {
+        font-size: 7.6pt !important;
+        line-height: 1.13 !important;
+        color: #000 !important;
+        text-align: justify !important;
+      }
+
+      .hobby-block,
+      .education-block {
+        gap: 0.8pt !important;
+        margin-top: 1pt !important;
+        font-size: 7.6pt !important;
+        line-height: 1.13 !important;
+      }
+
+      .edu-row,
+      .languages-row {
+        font-size: 7.6pt !important;
+        line-height: 1.13 !important;
+      }
+
+      .role-title,
+      .role-dates,
+      .project-subheading,
+      .project-name,
+      .edu-degree strong,
+      .skill-category {
+        color: #000 !important;
+      }
+
+      .link-badge {
+        background-color: transparent !important;
+        box-shadow: none !important;
+        padding: 0 2pt !important;
+        border-radius: 2pt !important;
+        font-size: 6.8pt !important;
+        font-weight: 600 !important;
+        border: 0.5pt solid #6b7280 !important;
+        color: #111827 !important;
+        margin-left: 2pt !important;
+      }
+
+      .link-badge i {
+        color: #111827 !important;
+        font-size: 6.2pt !important;
+      }
+
+      .pulse-dot {
+        display: none !important;
+      }
+
+      section.resume-section,
+      .experience-block,
+      .project-card-item,
+      .project-group {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<div class="center">
-  <h1>Karthik Potti</h1>
-  <p>Full Stack Java &amp; GenAI Engineer | Spring Boot, Angular/React, Python, LangChain | BFSI &amp; Payments</p>
-  <p>Hyderabad, India | +91 9515759632 | <a href="mailto:karthikpotti842@gmail.com">karthikpotti842@gmail.com</a> | <a href="https://github.com/KarthikP-Mac">github.com/KarthikP-Mac</a> | <a href="https://linkedin.com/in/karthik-potti842">linkedin.com/in/karthik-potti842</a></p>
-</div>
-<h2>Professional Summary</h2>
-<p>Full Stack and GenAI Engineer with 4.5 years at <strong>Tata Consultancy Services</strong> delivering secure BFSI platforms, including ACH payment services processing $10M+ in quarterly transactions. Build production RAG pipelines analyzing 7,000–9,000 daily call transcripts, alongside Java/Spring Boot microservices and Angular/React UIs. Strong in API security, Azure CI/CD and end‑to‑end ownership in Agile teams.</p>
-<h2>Technical Skills</h2>
-<div class="skill-row"><b>Back‑End:</b> Java, Spring Boot, Spring Security, Spring Cloud, REST APIs, Microservices, API Gateway, Maven, Python, Flask, FastAPI, Node.js, Express.js, WebSocket, C</div>
-<div class="skill-row"><b>Front‑End:</b> Angular, React, TypeScript, JavaScript, Angular Material, HTML5, CSS3, Bootstrap, PWA</div>
-<div class="skill-row"><b>Databases:</b> Oracle SQL, MySQL, MongoDB, Firebase Firestore</div>
-<div class="skill-row"><b>AI &amp; GenAI:</b> LangChain, LangGraph, AutoGen, RAG/CRAG, FAISS, Embeddings, Vector Databases (Pinecone, Chroma), Semantic Search, Prompt Engineering, LLM Evaluation, Hallucination Mitigation, Guardrails, Latency &amp; Cost Optimization, OpenAI, Gemini, Claude &amp; Groq APIs, Azure OCR</div>
-<div class="skill-row"><b>ML &amp; NLP:</b> Fine‑Tuning, Hugging Face, PyTorch, NLP</div>
-<div class="skill-row"><b>DevOps &amp; Cloud:</b> Azure DevOps (CI/CD), Azure Kubernetes Service, Docker, GitHub Actions, Git, Linux, Shell, Logic Apps</div>
-<div class="skill-row"><b>Security &amp; Testing:</b> JWT, OAuth2, RBAC, Veracode, JUnit, Unit &amp; Integration Testing, Code Reviews, Design Patterns, SOLID, System Design, Agile/SDLC</div>
-<h2>Professional Experience</h2>
-<h3>IT Systems Engineer – Full Stack Developer (Java &amp; GenAI) – May 2022 – Present</h3>
-<p><em>Tata Consultancy Services (Client: Equitable Financial Life Insurance), Hyderabad, India</em></p>
-<h4>Latte Rewrite &amp; ACH Integration</h4>
-<ul>
-  <li>Engineered Java Spring Boot microservices (Spring Security) and Angular UIs (TypeScript, Angular Material) to integrate ACH payments with Bank of America, securely processing <strong>$10M+</strong> in quarterly transactions.</li>
-  <li>Developed a multi‑window modal manager in Angular and reusable Angular/React component libraries, cutting UI development cycles by <strong>35 %</strong>.</li>
-</ul>
-<h4>Call Intelligence GenAI Platform</h4>
-<ul>
-  <li>Built RAG pipelines (Python, LangChain, embeddings, vector databases, semantic search) that convert <strong>7,000–9,000</strong> daily call transcripts into SQL, improving throughput by <strong>40 %</strong>.</li>
-  <li>Mitigated hallucinations and optimized latency/cost by adding LLM evaluation, guardrails and prompt tuning.</li>
-  <li>Delivered a React + Flask REST dashboard with Power BI, improving decision‑making efficiency by <strong>30 %</strong>.</li>
-  <li>Created an Azure OCR service for PDFs (<strong>80 % faster, 99 % accuracy</strong>) and AutoGen reporting agents that save <strong>15+ hours weekly</strong>.</li>
-</ul>
-<h4>Cross‑Project Contributions</h4>
-<ul>
-  <li>Led vulnerability remediation across <strong>100+ critical REST APIs</strong> through a reusable Maven JAR shared by <strong>10+</strong> microservices, cutting duplicate effort by about <strong>60 %</strong>.</li>
-  <li>Secured REST APIs with JWT, OAuth2 and RBAC, passing <strong>100 % of security audits</strong> and Veracode scans; applied design patterns, SOLID principles and JUnit unit & integration tests.</li>
-  <li>Optimized Azure DevOps CI/CD pipelines, cutting manual deployment effort by <strong>70 %</strong>, tripling release frequency and reducing MTTR by <strong>45 %</strong> through logging and monitoring on AKS.</li>
-  <li>Managed Linux batch jobs (shell, WinSCP) at <strong>99.9 % reliability</strong>; owned system design from requirements to production.</li>
-</ul>
-<h2>AI Engineering Projects</h2>
-<ul>
-  <li><strong>BFSI Banking AI Copilot (Agentic RAG)</strong> (Python, LangChain, CRAG, FAISS, Streamlit, Groq API) – Built a corrective RAG financial assistant with FAISS retrieval and multi‑LLM fallback routing, enabling model hot‑swaps without refactoring. <a href="https://karthikp-mac-banking-ai-copilot.hf.space/">Live Demo</a></li>
-  <li><strong>Jarvis Voice‑to‑Voice AI Assistant</strong> (React, FastAPI, WebSockets, Groq Whisper, ONNX, ElevenLabs, Docker) – Real‑time voice assistant with duplex WebSocket audio streaming, dual‑engine speech synthesis and a regex safety guardrail. <a href="https://karthikp-mac-jarvis-ai-assistant.hf.space/">Live Demo</a></li>
-  <li><strong>HackerRank Orchestrate – Multimodal AI Notification Router</strong> (Python, Pandas, OCR, ASR, Prompt Engineering) – 24‑hour hackathon router classifying text, image and voice inputs into notify, digest or mute with confidence scoring over 12+ data sources. <a href="https://raw.githubusercontent.com/KarthikP-Mac/KarthikP-Mac/main/assets/hackerrank_orchestrate_preview.webp">Preview Asset</a></li>
-</ul>
-<h2>Full Stack Projects</h2>
-<ul>
-  <li><strong>WebRTC Video Conferencing Engine</strong> (React, Spring Boot, Java 21 Virtual Threads, WebSockets, Docker, Render) – Peer‑to‑peer video platform with screen sharing and WebSocket signaling. <a href="https://web-rtc-lq00.onrender.com/">Live Demo</a></li>
-  <li><strong>Real‑Time WebSocket Chat Infrastructure</strong> (Angular, Spring Boot, STOMP, Microservices, Docker, Render) – Low‑latency bi‑directional messaging over STOMP/WebSockets with active user connection tracking. <a href="https://web-sockets-ju5x.onrender.com/">Live Demo</a></li>
-  <li><strong>Sticky‑Notes Workspace (PWA)</strong> (React, Firebase Firestore, Firebase Auth, Vercel) – Kanban/Canvas PWA with custom drag‑and‑drop, Google OAuth2 login and offline Firestore sync. <a href="https://stickynotes-pk-mac.vercel.app/">Live Demo</a></li>
-  <li><strong>Enterprise Institution Web Portal</strong> (React, Node.js, Express.js, REST APIs, Bootstrap, SMTP) – Portal for course enrollment, student records, online quizzes and automated emails. <a href="https://adarsh-computers.vercel.app/">Live Website</a></li>
-</ul>
-<h2>Education, Certifications &amp; Languages</h2>
-<p><strong>B.Tech in Computer Science and Engineering</strong>, NRI Institute of Technology – Graduated: 2021 | CGPA: 7.68</p>
-<p><strong>Claude Certified Associate – Foundations</strong>, Anthropic – Nov 2026 (valid through Nov 2027)</p>
-<p><strong>Languages:</strong> English (Professional), Telugu (Native), Hindi (Professional)</p>
+  <div class="resume-wrapper" id="resume-wrapper">
+    <header class="resume-header">
+      <h1 class="name-title">Karthik Potti</h1>
+      <p class="sub-title">Full Stack Java &amp; GenAI Engineer | Spring Boot, Angular/React, Python, LangChain | BFSI
+        &amp; Payments</p>
+      <div class="contact-container">
+        <div class="contact-line">
+          <a href="mailto:karthikpotti842@gmail.com" class="contact-item"><i
+              class="fas fa-envelope contact-icon"></i>karthikpotti842@gmail.com</a>
+          <span class="contact-divider">|</span>
+          <span class="contact-item"><i class="fas fa-phone contact-icon"></i>+91 9515759632</span>
+          <span class="contact-divider">|</span>
+          <a href="https://github.com/KarthikP-Mac" class="contact-item"><i
+              class="fab fa-github contact-icon"></i>github.com/KarthikP-Mac</a>
+          <span class="contact-divider">|</span>
+          <a href="https://linkedin.com/in/karthik-potti842" class="contact-item"><i
+              class="fab fa-linkedin contact-icon"></i>linkedin.com/in/karthik-potti842</a>
+        </div>
+        <div class="contact-line">
+          <span class="contact-item"><i class="fas fa-map-marker-alt contact-icon"></i>Hyderabad, India</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="resume-section">
+      <h2 class="section-title">Professional Summary</h2>
+      <p class="summary-text">Full Stack and GenAI Engineer with 4.5 years at <strong>Tata Consultancy Services</strong>
+        delivering secure BFSI platforms, including ACH payment services processing $10M+ in quarterly transactions.
+        Build production RAG pipelines analyzing 7,000–9,000 daily call transcripts, alongside Java/Spring Boot
+        microservices and Angular/React UIs. Strong in API security, Azure CI/CD and end‑to‑end ownership in Agile
+        teams.</p>
+    </section>
+
+    <section class="resume-section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-block">
+        <div class="skill-row"><span class="skill-category">Back‑End:</span> <span class="skill-items">Java, Spring
+            Boot, Spring Security, Spring Cloud, REST APIs, Microservices, API Gateway, Maven, Python, Flask, FastAPI,
+            Node.js, Express.js, WebSocket, C</span></div>
+        <div class="skill-row"><span class="skill-category">Front‑End:</span> <span class="skill-items">Angular, React,
+            TypeScript, JavaScript, Angular Material, HTML5, CSS3, Bootstrap, PWA</span></div>
+        <div class="skill-row"><span class="skill-category">Databases:</span> <span class="skill-items">Oracle SQL,
+            MySQL, MongoDB, Firebase Firestore</span></div>
+        <div class="skill-row"><span class="skill-category">AI &amp; GenAI:</span> <span class="skill-items">LangChain,
+            LangGraph, AutoGen, RAG/CRAG, FAISS, Embeddings, Vector Databases (Pinecone, Chroma), Semantic Search,
+            Prompt Engineering, LLM Evaluation, Hallucination Mitigation, Guardrails, Latency &amp; Cost Optimization,
+            OpenAI, Gemini, Claude &amp; Groq APIs, Azure OCR</span></div>
+        <div class="skill-row"><span class="skill-category">ML &amp; NLP:</span> <span class="skill-items">Fine‑Tuning,
+            Hugging Face, PyTorch, NLP</span></div>
+        <div class="skill-row"><span class="skill-category">DevOps &amp; Cloud:</span> <span class="skill-items">Azure
+            DevOps (CI/CD), Azure Kubernetes Service, Docker, GitHub Actions, Git, Linux, Shell, Logic Apps</span></div>
+        <div class="skill-row"><span class="skill-category">Security &amp; Testing:</span> <span
+            class="skill-items">JWT, OAuth2, RBAC, Veracode, JUnit, Unit &amp; Integration Testing, Code Reviews, Design
+            Patterns, SOLID, System Design, Agile/SDLC</span></div>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2 class="section-title">Professional Experience</h2>
+      <div class="experience-block">
+        <div class="role-row">
+          <div class="role-title">IT Systems Engineer – Full Stack Developer (Java &amp; GenAI)</div>
+          <div class="role-dates">May 2022 – Present</div>
+        </div>
+        <div class="company-row">
+          <div class="company-name">Tata Consultancy Services (Client: Equitable Financial Life Insurance)</div>
+          <div class="company-location">Hyderabad, India</div>
+        </div>
+        <div class="project-group">
+          <h3 class="project-subheading">Latte Rewrite &amp; ACH Integration</h3>
+          <ul class="bullet-list">
+            <li>Engineered Java Spring Boot microservices (Spring Security) and Angular UIs (TypeScript, Angular
+              Material) to integrate ACH payments with Bank of America, securely processing <strong>$10M+</strong> in
+              quarterly transactions.</li>
+            <li>Developed a multi‑window modal manager in Angular and reusable Angular/React component libraries,
+              cutting UI development cycles by <strong>35 %</strong>.</li>
+          </ul>
+        </div>
+        <div class="project-group">
+          <h3 class="project-subheading">Call Intelligence GenAI Platform</h3>
+          <ul class="bullet-list">
+            <li>Built RAG pipelines (Python, LangChain, embeddings, vector databases, semantic search) that convert
+              <strong>7,000–9,000</strong> daily call transcripts into SQL, improving throughput by
+              <strong>40 %</strong>.
+            </li>
+            <li>Mitigated hallucinations and optimized latency/cost by adding LLM evaluation, guardrails and prompt
+              tuning.</li>
+            <li>Delivered a React + Flask REST dashboard with Power BI, improving decision‑making efficiency by
+              <strong>30 %</strong>.
+            </li>
+            <li>Created an Azure OCR service for PDFs (<strong>80 % faster, 99 % accuracy</strong>) and AutoGen
+              reporting agents that save <strong>15+ hours weekly</strong>.</li>
+          </ul>
+        </div>
+        <div class="project-group">
+          <h3 class="project-subheading">Cross‑Project Contributions</h3>
+          <ul class="bullet-list">
+            <li>Led vulnerability remediation across <strong>100+ critical REST APIs</strong> through a reusable Maven
+              JAR shared by <strong>10+</strong> microservices, cutting duplicate effort by about <strong>60 %</strong>.
+            </li>
+            <li>Secured REST APIs with JWT, OAuth2 and RBAC, passing <strong>100 % of security audits</strong> and
+              Veracode scans; applied design patterns, SOLID principles and JUnit unit & integration tests.</li>
+            <li>Optimized Azure DevOps CI/CD pipelines, cutting manual deployment effort by <strong>70 %</strong>,
+              tripling release frequency and reducing MTTR by <strong>45 %</strong> through logging and monitoring on
+              AKS.</li>
+            <li>Managed Linux batch jobs (shell, WinSCP) at <strong>99.9 % reliability</strong>; owned system design
+              from requirements to production.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2 class="section-title">AI Engineering Projects</h2>
+      <div class="projects-container">
+        <div class="project-card-item">
+          <span class="project-name">BFSI Banking AI Copilot (Agentic RAG)</span> <span class="project-tech">(Python,
+            LangChain, CRAG, FAISS, Streamlit, Groq API)</span> – Built a corrective RAG financial assistant with FAISS
+          retrieval and multi‑LLM fallback routing, enabling model hot‑swaps without refactoring.
+          <a href="https://karthikp-mac-banking-ai-copilot.hf.space/" class="link-badge badge-demo"><i
+              class="fas fa-external-link-alt"></i>Live Demo</a>
+        </div>
+        <div class="project-card-item">
+          <span class="project-name">Jarvis Voice‑to‑Voice AI Assistant</span> <span class="project-tech">(React,
+            FastAPI, WebSockets, Groq Whisper, ONNX, ElevenLabs, Docker)</span> – Real‑time voice assistant with duplex
+          WebSocket audio streaming, dual‑engine speech synthesis and a regex safety guardrail.
+          <a href="https://karthikp-mac-jarvis-ai-assistant.hf.space/" class="link-badge badge-demo"><i
+              class="fas fa-external-link-alt"></i>Live Demo</a>
+        </div>
+        <div class="project-card-item">
+          <span class="project-name">HackerRank Orchestrate – Multimodal AI Notification Router</span> <span
+            class="project-tech">(Python, Pandas, OCR, ASR, Prompt Engineering)</span> – 24‑hour hackathon router
+          classifying text, image and voice inputs into notify, digest or mute with confidence scoring over 12+ data
+          sources.
+          <a href="https://raw.githubusercontent.com/KarthikP-Mac/KarthikP-Mac/main/assets/hackerrank_orchestrate_preview.webp"
+            class="link-badge badge-asset"><i class="fas fa-image"></i>Preview Asset</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2 class="section-title">Full Stack Projects</h2>
+      <div class="projects-container">
+        <div class="project-card-item">
+          <span class="project-name">WebRTC Video Conferencing Engine</span> <span class="project-tech">(React, Spring
+            Boot, Java 21 Virtual Threads, WebSockets, Docker, Render)</span> – Peer‑to‑peer video platform with screen
+          sharing and WebSocket signaling.
+          <a href="https://web-rtc-lq00.onrender.com/" class="link-badge badge-demo"><i
+              class="fas fa-external-link-alt"></i>Live Demo</a>
+        </div>
+        <div class="project-card-item">
+          <span class="project-name">Real‑Time WebSocket Chat Infrastructure</span> <span class="project-tech">(Angular,
+            Spring Boot, STOMP, Microservices, Docker, Render)</span> – Low‑latency bi‑directional messaging over
+          STOMP/WebSockets with active user connection tracking.
+          <a href="https://web-sockets-ju5x.onrender.com/" class="link-badge badge-demo"><i
+              class="fas fa-external-link-alt"></i>Live Demo</a>
+        </div>
+        <div class="project-card-item">
+          <span class="project-name">Sticky‑Notes Workspace (PWA)</span> <span class="project-tech">(React, Firebase
+            Firestore, Firebase Auth, Vercel)</span> – Kanban/Canvas PWA with custom drag‑and‑drop, Google OAuth2 login
+          and offline Firestore sync.
+          <a href="https://stickynotes-pk-mac.vercel.app/" class="link-badge badge-demo"><i
+              class="fas fa-external-link-alt"></i>Live Demo</a>
+        </div>
+        <div class="project-card-item">
+          <span class="project-name">Enterprise Institution Web Portal</span> <span class="project-tech">(React,
+            Node.js, Express.js, REST APIs, Bootstrap, SMTP)</span> – Portal for course enrollment, student records,
+          online quizzes and automated emails.
+          <a href="https://adarsh-computers.vercel.app/" class="link-badge badge-website"><i
+              class="fas fa-external-link-alt"></i>Live Website</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2 class="section-title">Education, Certifications &amp; Languages</h2>
+      <div class="education-block">
+        <div class="edu-row">
+          <div class="edu-degree"><strong>B.Tech in Computer Science and Engineering</strong>, NRI Institute of
+            Technology – Graduated: 2021 | CGPA: 7.68</div>
+        </div>
+        <div class="edu-row">
+          <div class="edu-degree"><strong>Claude Certified Associate – Foundations</strong>, Anthropic – Nov 2026 (valid
+            through Nov 2027)</div>
+        </div>
+        <div class="languages-row">
+          <strong>Languages:</strong> English (Professional), Telugu (Native), Hindi (Professional)
+        </div>
+      </div>
+    </section>
+  </div>
 </body>
+
 </html>
